@@ -1,0 +1,5 @@
+"@systemfsoftware/effect-readiness@1.1.5":
+  dir: packages/effect-readiness
+  intents:
+    - effect-4-2
+    - pnpm-versioning

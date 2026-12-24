@@ -1,5 +1,13 @@
 # @systemfsoftware/effect-readiness
 
+## 1.1.5
+
+### Patch Changes
+
+- Requires `@effect/platform-node` 4.2.1 or later.
+
+- Releases are versioned by pnpm from this version on. The published code is unchanged.
+
 ## 1.1.4
 
 ### Patch Changes
