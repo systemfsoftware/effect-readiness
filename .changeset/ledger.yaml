@@ -3,3 +3,7 @@
   intents:
     - effect-4-2
     - pnpm-versioning
+"@systemfsoftware/effect-readiness@2.0.0":
+  dir: packages/effect-readiness
+  intents:
+    - require-node-26
